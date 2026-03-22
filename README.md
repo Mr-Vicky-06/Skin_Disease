@@ -1,1 +1,0 @@
-# Skin_intelligence_project
